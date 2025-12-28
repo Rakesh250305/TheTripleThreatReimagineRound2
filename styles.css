@@ -1,0 +1,134 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url(./fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: "Monarda";
+    src: url(./fonts/Monarda.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat";
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.wrapper {
+    background: linear-gradient(white, #9BDAE9);
+}
+
+nav li {
+    height: 3rem;
+    font-weight: 600;
+}
+
+nav a {
+    height: 100%;
+    padding: 0 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+nav a:hover {
+    background-color: #cfcfcf;
+    border-radius: 40px;
+}
+
+nav i:hover {
+    text-shadow: #000000 0 0 20px;
+}
+
+.sidebar {
+    position: fixed;
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.336);
+    display: none;
+}
+
+.sidebar li {
+    width: 100%;
+}
+
+.sidebar a {
+    width: 100%;
+}
+
+@media (max-width:1023px) {
+    .onmobile {
+        display: none;
+    }
+}
+
+
+/* Products */
+
+#box0 {
+    background: linear-gradient(#ffb686, #f66608);
+}
+
+#box1 {
+    background: linear-gradient(#9fa4e6, #398dbb);
+}
+
+#box2 {
+    background: linear-gradient(#d9d283, #998b00);
+}
+
+.product .box img {
+    transition: transform 1s ease-in-out;
+}
+
+.product .box:hover {
+    img {
+        transform: scale(1.2);
+    }
+}
+
+
+/* Footer */
+
+footer {
+    background-image: linear-gradient(#d5daff, #8ed7ff);
+}
+
+.subscribe input {
+    border: 2px solid black;
+}
+
+.services {
+    h6 {
+        font-weight: 600;
+        font-size: 1em;
+    }
+    ul {
+        width: max-content;
+        margin-right: 6em;
+        list-style: none;
+    }
+    li {
+        margin: 3% 0;
+    }
+}
+
+.bottom {
+    border-top: 1px solid black;
+    background-color: #8ed7ff;
+}
+
+.stroke {
+    -webkit-text-stroke: 1px white;
+    color: transparent;
+}
+
+#marquee .shoes {
+    transform: rotateY(180deg);
+}
